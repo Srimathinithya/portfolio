@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Srimathi Sekaran | Data Engineer</title>
-  <meta name="description" content="Portfolio of Srimathi Sekaran — Data Engineer specializing in ETL pipelines, SQL analytics, MLOps and real-time data systems." />
+  <meta name="description" content="Portfolio of Srimathi Sekaran — Junior Data Engineer at Aggregate Intelligence, building ETL pipelines, cloud data systems, SQL analytics and FastAPI applications." />
   <link rel="stylesheet" href="styles.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
@@ -12,35 +12,38 @@
 <body>
 
   <!-- NAV -->
-  <nav id="navbar">
+  <a class="skip-link" href="#hero">Skip to content</a>
+  <nav id="navbar" aria-label="Main navigation">
     <div class="nav-logo">SS<span class="dot">.</span></div>
-    <ul class="nav-links">
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul class="nav-links" id="nav-links">
       <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <a href="https://github.com/Srimathinithya/data-engineering-projects" target="_blank" class="btn-nav">GitHub ↗</a>
+    <a href="https://github.com/Srimathinithya/data-engineering-projects" target="_blank" rel="noopener noreferrer" class="btn-nav">GitHub ↗</a>
   </nav>
 
   <!-- HERO -->
   <section id="hero">
     <div class="hero-bg"></div>
     <div class="hero-content">
-      <p class="hero-tag"><span class="tag-dot"></span> Available for opportunities</p>
+      <p class="hero-tag"><span class="tag-dot"></span> Junior Data Engineer · Coimbatore, India</p>
       <h1 class="hero-title">Hi, I'm <span class="gradient-text">Srimathi Sekaran</span></h1>
-      <h2 class="hero-subtitle">Data Engineer & MLOps Engineer</h2>
-      <p class="hero-desc">Final-year CSE student building production-grade ETL pipelines, SQL analytics systems, and ML observability layers. I turn raw data into reliable, scalable infrastructure.</p>
+      <h2 class="hero-subtitle">Data Engineering · Python · Cloud Data Systems</h2>
+      <p class="hero-desc">Junior Data Engineer at Aggregate Intelligence. I build ETL pipelines, automate API ingestion, and design analytical data systems with Python, Spark, PostgreSQL, and MongoDB.</p>
       <div class="hero-cta">
         <a href="#projects" class="btn-primary">View Projects</a>
-        <a href="mailto:csesrimathi@gmail.com" class="btn-secondary">Get in Touch</a>
+        <a href="resume.pdf" class="btn-secondary" download="Srimathi-Sekaran-Resume.pdf">Download Resume ↓</a>
       </div>
       <div class="hero-stats">
-        <div class="stat"><span class="stat-num">10</span><span class="stat-label">Projects Built</span></div>
-        <div class="stat-divider"></div>
         <div class="stat"><span class="stat-num">500+</span><span class="stat-label">GB Data Migrated</span></div>
         <div class="stat-divider"></div>
-        <div class="stat"><span class="stat-num">95%</span><span class="stat-label">Anomaly Detection Rate</span></div>
+        <div class="stat"><span class="stat-num">70%</span><span class="stat-label">Fewer Duplicate Payloads</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">5</span><span class="stat-label">Hours Saved / Week</span></div>
       </div>
     </div>
     <div class="hero-visual">
@@ -48,11 +51,11 @@
         <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span><span class="code-title">pipeline.py</span></div>
         <pre class="code-body"><code><span class="c-keyword">class</span> <span class="c-class">DataEngineer</span>:
   name  = <span class="c-str">"Srimathi Sekaran"</span>
-  role  = <span class="c-str">"Data Engineer"</span>
+  role  = <span class="c-str">"Junior Data Engineer"</span>
   stack = [
     <span class="c-str">"Python"</span>, <span class="c-str">"Spark"</span>,
     <span class="c-str">"PostgreSQL"</span>, <span class="c-str">"MongoDB"</span>,
-    <span class="c-str">"MLflow"</span>, <span class="c-str">"FastAPI"</span>,
+    <span class="c-str">"Airflow"</span>, <span class="c-str">"FastAPI"</span>,
     <span class="c-str">"Redis"</span>, <span class="c-str">"Docker"</span>,
   ]
   status = <span class="c-str">"Building "</span></code></pre>
@@ -67,21 +70,42 @@
       <h2 class="section-title">Who I Am</h2>
       <div class="about-grid">
         <div class="about-text">
-          <p>I'm a final-year Computer Science student at <strong>Jai Shriram Engineering College</strong>, passionate about building robust data infrastructure that powers real business decisions.</p>
-          <p>Over the past year I've designed and delivered <strong>10 end-to-end data engineering projects</strong> — from multi-cloud ETL migrations and SQL analytics warehouses, to real-time streaming pipelines with Redis deduplication and MLOps model tracking systems.</p>
-          <p>I write clean, production-ready Python, architect scalable database schemas, and build observable pipelines that alert teams to failures before they cause damage.</p>
+          <p>I'm a <strong>Junior Data Engineer at Aggregate Intelligence India Private Limited</strong>, based in Coimbatore. Since October 2025, I've worked on hospitality data pipelines, cloud migrations, and analytical reporting.</p>
+          <p>My work includes migrating <strong>500+ GB of hospitality data</strong> across AWS S3, Wasabi, PostgreSQL, and MongoDB; normalizing API data; and orchestrating batch workflows with Apache Airflow and cron.</p>
+          <p>I also build FastAPI services, including a role-based credential management platform with just-in-time database access. My toolkit includes LangChain, LangGraph, LlamaIndex, and n8n AI Agents, alongside data quality, monitoring, and SQL analytics.</p>
           <div class="about-links">
-            <a href="https://www.linkedin.com/in/srimathi-sekaran-335179274" target="_blank" class="social-chip"><i class="fab fa-linkedin"></i> LinkedIn</a>
-            <a href="https://github.com/Srimathinithya" target="_blank" class="social-chip"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/srimathi-sekaran-335179274" target="_blank" rel="noopener noreferrer" class="social-chip"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="https://github.com/Srimathinithya" target="_blank" rel="noopener noreferrer" class="social-chip"><i class="fab fa-github"></i> GitHub</a>
             <a href="mailto:csesrimathi@gmail.com" class="social-chip"><i class="fas fa-envelope"></i> Email</a>
           </div>
         </div>
         <div class="about-cards">
-          <div class="info-card glass"><i class="fas fa-graduation-cap"></i><div><strong>Education</strong><p>B.E Computer Science<br/>Jai Shriram Engineering College</p></div></div>
-          <div class="info-card glass"><i class="fas fa-map-marker-alt"></i><div><strong>Location</strong><p>Tamil Nadu, India</p></div></div>
+          <div class="info-card glass"><i class="fas fa-graduation-cap"></i><div><strong>Current Role</strong><p>Junior Data Engineer<br/>Aggregate Intelligence</p></div></div>
+          <div class="info-card glass"><i class="fas fa-map-marker-alt"></i><div><strong>Location</strong><p>Coimbatore, Tamil Nadu, India</p></div></div>
           <div class="info-card glass"><i class="fas fa-envelope"></i><div><strong>Email</strong><p>csesrimathi@gmail.com</p></div></div>
-          <div class="info-card glass"><i class="fas fa-circle-check" style="color:#22c55e"></i><div><strong>Status</strong><p>Open to full-time & internship roles</p></div></div>
+          <div class="info-card glass"><i class="fas fa-circle-check" style="color:#22c55e"></i><div><strong>Focus</strong><p>Data Engineering<br/>Python &amp; FastAPI</p></div></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="section-inner">
+      <div class="section-label">// experience</div>
+      <h2 class="section-title">Professional Experience</h2>
+      <div class="experience-list">
+        <article class="experience-card glass">
+          <div class="experience-heading"><h3>Junior Data Engineer</h3><span>Oct 2025 – Present</span></div>
+          <p class="company">Aggregate Intelligence India Private Limited</p>
+          <ul>
+            <li>Built Python, Pandas, and Spark ETL pipelines to migrate 500+ GB of hospitality data across AWS S3, Wasabi, PostgreSQL, and MongoDB.</li>
+            <li>Automated competitor benchmarking reports using CTEs, window functions, and partitioning, saving 5 hours of manual refresh work per week.</li>
+            <li>Orchestrated batch workflows with Apache Airflow and cron; applied data quality checks across pipeline stages, reducing data errors by 50%.</li>
+            <li>Designed PostgreSQL warehousing schemas and used PySpark for distributed transformations, supported by Docker, execution logging, and monitoring.</li>
+          </ul>
+        </article>
+        <article class="experience-card glass"><h3>Software Testing Trainee</h3><p class="company">CloudZoo India Softwares</p><p>Conducted stress and load testing to evaluate application scalability and reliability under peak traffic, identifying defects before deployment.</p></article>
+        <article class="experience-card glass"><h3>Web Developer Trainee</h3><p class="company">Gateway Software Solutions</p><p>Built interactive UI components with HTML, CSS, and JavaScript, focusing on web standards and cross-browser compatibility.</p></article>
       </div>
     </div>
   </section>
@@ -92,42 +116,14 @@
       <div class="section-label">// skills</div>
       <h2 class="section-title">Tech Stack</h2>
       <div class="skills-grid">
-        <div class="skill-group glass">
-          <h3><i class="fas fa-code"></i> Languages</h3>
-          <div class="skill-tags">
-            <span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java</span><span class="tag">C</span><span class="tag">JavaScript</span>
-          </div>
-        </div>
-        <div class="skill-group glass">
-          <h3><i class="fas fa-pipe"></i> Data Engineering</h3>
-          <div class="skill-tags">
-            <span class="tag">Apache Spark</span><span class="tag">Pandas</span><span class="tag">ETL Pipelines</span><span class="tag">Batch Processing</span><span class="tag">Delta Loads</span><span class="tag">Cron</span>
-          </div>
-        </div>
-        <div class="skill-group glass">
-          <h3><i class="fas fa-database"></i> Databases & Storage</h3>
-          <div class="skill-tags">
-            <span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Redis</span><span class="tag">MySQL</span><span class="tag">AWS S3</span><span class="tag">Wasabi</span>
-          </div>
-        </div>
-        <div class="skill-group glass">
-          <h3><i class="fas fa-chart-line"></i> SQL Analytics</h3>
-          <div class="skill-tags">
-            <span class="tag">CTEs</span><span class="tag">Window Functions</span><span class="tag">Star Schema</span><span class="tag">Partitioning</span><span class="tag">Materialized Views</span>
-          </div>
-        </div>
-        <div class="skill-group glass">
-          <h3><i class="fas fa-robot"></i> ML & MLOps</h3>
-          <div class="skill-tags">
-            <span class="tag">Scikit-learn</span><span class="tag">MLflow</span><span class="tag">ARIMA</span><span class="tag">Isolation Forest</span><span class="tag">Statsmodels</span><span class="tag">Pydantic</span>
-          </div>
-        </div>
-        <div class="skill-group glass">
-          <h3><i class="fas fa-server"></i> APIs & DevOps</h3>
-          <div class="skill-tags">
-            <span class="tag">FastAPI</span><span class="tag">Flask</span><span class="tag">Docker</span><span class="tag">Git</span><span class="tag">Postman</span><span class="tag">SMTP</span>
-          </div>
-        </div>
+<div class="skill-group glass"><h3><i class="fas fa-code" aria-hidden="true"></i> Languages & Libraries</h3><div class="skill-tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Java</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">PyMongo</span></div></div>
+<div class="skill-group glass"><h3><i class="fas fa-layer-group" aria-hidden="true"></i> Data Engineering & Warehousing</h3><div class="skill-tags"><span class="tag">ETL / ELT</span><span class="tag">Apache Spark</span><span class="tag">PySpark</span><span class="tag">Batch Processing</span><span class="tag">Delta Tables</span><span class="tag">Data Modeling</span><span class="tag">Schema Design</span><span class="tag">Data Partitioning</span></div></div>
+<div class="skill-group glass"><h3><i class="fas fa-database" aria-hidden="true"></i> Databases & Cloud Storage</h3><div class="skill-tags"><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">MongoDB Atlas</span><span class="tag">NoSQL</span><span class="tag">Redis</span><span class="tag">AWS S3</span><span class="tag">Wasabi</span></div></div>
+<div class="skill-group glass"><h3><i class="fas fa-robot" aria-hidden="true"></i> AI Engineering & LLM Systems</h3><div class="skill-tags"><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">LlamaIndex</span><span class="tag">n8n AI Agents</span></div></div>
+<div class="skill-group glass"><h3><i class="fas fa-server" aria-hidden="true"></i> APIs & Application Development</h3><div class="skill-tags"><span class="tag">FastAPI</span><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">Pydantic</span><span class="tag">Next.js</span><span class="tag">OOP</span></div></div>
+<div class="skill-group glass"><h3><i class="fas fa-gears" aria-hidden="true"></i> Orchestration & DevOps</h3><div class="skill-tags"><span class="tag">Apache Airflow</span><span class="tag">Cron Scheduling</span><span class="tag">Docker</span><span class="tag">Git</span><span class="tag">Pipeline Monitoring</span><span class="tag">Execution Logging</span></div></div>
+<div class="skill-group glass"><h3><i class="fas fa-chart-line" aria-hidden="true"></i> SQL Analytics & Data Quality</h3><div class="skill-tags"><span class="tag">CTEs</span><span class="tag">Window Functions</span><span class="tag">Materialized Views</span><span class="tag">Data Validation</span><span class="tag">Data Cleaning</span><span class="tag">Distributed Processing</span></div></div>
+<div class="skill-group glass"><h3><i class="fas fa-flask" aria-hidden="true"></i> ML & MLOps Projects</h3><div class="skill-tags"><span class="tag">ARIMA</span><span class="tag">Statsmodels</span><span class="tag">Scikit-learn</span><span class="tag">Isolation Forest</span><span class="tag">MLflow</span></div></div>
       </div>
     </div>
   </section>
@@ -138,15 +134,25 @@
       <div class="section-label">// projects</div>
       <h2 class="section-title">Featured Work</h2>
       <div class="filter-tabs">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="etl">ETL & Ingestion</button>
-        <button class="filter-btn" data-filter="analytics">Analytics</button>
-        <button class="filter-btn" data-filter="ml">ML & MLOps</button>
+        <button class="filter-btn active" aria-pressed="true" data-filter="all">All</button>
+        <button class="filter-btn" aria-pressed="false" data-filter="etl">ETL & Ingestion</button>
+        <button class="filter-btn" aria-pressed="false" data-filter="analytics">Analytics</button>
+        <button class="filter-btn" aria-pressed="false" data-filter="ml">ML & MLOps</button>
+        <button class="filter-btn" aria-pressed="false" data-filter="platform">Access Platform</button>
       </div>
       <div class="projects-grid" id="projectsGrid">
+        <div class="project-card glass" data-category="platform">
+          <div class="project-header"><span class="project-icon" aria-hidden="true">⌁</span><span class="project-kind">Access management</span></div>
+          <h3>Credential Management Platform</h3>
+          <p>Role-based database access with separate user, admin, and super-admin workspaces. Requests are scoped to process and server targets, with admins assigning database roles before approval.</p>
+          <p>Provisions temporary PostgreSQL users, displays passwords once, and revokes access on expiry. AWS Secrets Manager, audit history, and rotation history support credential management and access tracking.</p>
+          <div class="project-impact">Just-in-time credentials · Approval-based access</div>
+          <div class="project-tags"><span>FastAPI</span><span>Next.js</span><span>PostgreSQL</span><span>AWS Secrets Manager</span></div>
+        </div>
+
 
         <div class="project-card glass" data-category="etl">
-          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/01-cloud-data-migration-etl" target="_blank"><i class="fab fa-github"></i></a></div></div>
+          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/01-cloud-data-migration-etl" target="_blank" rel="noopener noreferrer" aria-label="View project on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></div></div>
           <h3>Cloud Data Migration & ETL Platform</h3>
           <p>Multi-stage ETL migrating 500+ GB hospitality data across AWS S3, PostgreSQL & MongoDB with zero data loss using batch partitioning and delta loads.</p>
           <div class="project-impact"> Zero data loss · Automated refresh cycles</div>
@@ -154,7 +160,7 @@
         </div>
 
         <div class="project-card glass" data-category="etl">
-          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/02-realtime-api-ingestion" target="_blank"><i class="fab fa-github"></i></a></div></div>
+          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/02-realtime-api-ingestion" target="_blank" rel="noopener noreferrer" aria-label="View project on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></div></div>
           <h3>Real-Time API Ingestion Pipeline</h3>
           <p>Paginated REST API consumer normalizing 15+ inconsistent JSON schemas into unified MongoDB collections with hourly refresh cycles.</p>
           <div class="project-impact"> 100% manual effort eliminated</div>
@@ -162,7 +168,7 @@
         </div>
 
         <div class="project-card glass" data-category="etl">
-          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/10-advanced-realtime-ingestion" target="_blank"><i class="fab fa-github"></i></a></div></div>
+          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/10-advanced-realtime-ingestion" target="_blank" rel="noopener noreferrer" aria-label="View project on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></div></div>
           <h3>Advanced Real-Time Ingestion</h3>
           <p>Multi-threaded producer-consumer pipeline with Redis key caching for deduplication, Pydantic schema validation, and bulk MongoDB upserts.</p>
           <div class="project-impact"> 70% duplicate reduction</div>
@@ -170,23 +176,23 @@
         </div>
 
         <div class="project-card glass" data-category="etl">
-          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/05-student-data-platform" target="_blank"><i class="fab fa-github"></i></a></div></div>
+          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/05-student-data-platform" target="_blank" rel="noopener noreferrer" aria-label="View project on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></div></div>
           <h3>Student Data Management Platform</h3>
-          <p>FastAPI + MongoDB CRUD platform with optimized indexes for sub-millisecond lookups and Spark-powered bulk CSV ingestion engine.</p>
+          <p>FastAPI + MongoDB CRUD platform with optimized indexes for efficient lookups and Spark-powered bulk CSV ingestion engine.</p>
           <div class="project-impact"> Optimized index-driven queries</div>
           <div class="project-tags"><span>FastAPI</span><span>MongoDB</span><span>Spark</span><span>Docker</span></div>
         </div>
 
         <div class="project-card glass" data-category="analytics">
-          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/03-attendance-data-warehouse" target="_blank"><i class="fab fa-github"></i></a></div></div>
+          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/03-attendance-data-warehouse" target="_blank" rel="noopener noreferrer" aria-label="View project on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></div></div>
           <h3>Attendance Data Warehouse</h3>
           <p>Range-partitioned star schema warehouse with dynamic date dimensions, absenteeism views, and Spark batch ingestion for 1,000+ student records.</p>
-          <div class="project-impact"> Hours → sub-second reporting</div>
+          <div class="project-impact"> Hours → minutes for reporting</div>
           <div class="project-tags"><span>Spark</span><span>PostgreSQL</span><span>Star Schema</span><span>SQL</span></div>
         </div>
 
         <div class="project-card glass" data-category="analytics">
-          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/04-competitor-price-analytics" target="_blank"><i class="fab fa-github"></i></a></div></div>
+          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/04-competitor-price-analytics" target="_blank" rel="noopener noreferrer" aria-label="View project on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></div></div>
           <h3>Competitor Price Volatility Analytics</h3>
           <p>7-day rolling volatility scorecards using CTEs, LAG/DENSE_RANK window functions, and materialized views. Automated SMTP report delivery.</p>
           <div class="project-impact"> Actionable pricing intelligence</div>
@@ -194,31 +200,31 @@
         </div>
 
         <div class="project-card glass" data-category="analytics">
-          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/06-etl-monitoring-alerting" target="_blank"><i class="fab fa-github"></i></a></div></div>
+          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/06-etl-monitoring-alerting" target="_blank" rel="noopener noreferrer" aria-label="View project on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></div></div>
           <h3>ETL Monitoring & Alerting System</h3>
           <p>Observability layer with schema drift detection, row-count validation, execution timers, and automated email/Zoom failure alerts across 10+ jobs.</p>
-          <div class="project-impact"> Zero undetected pipeline failures</div>
+          <div class="project-impact"> Schema checks · Automated failure alerts</div>
           <div class="project-tags"><span>Python</span><span>Logging</span><span>SMTP</span><span>Pandas</span></div>
         </div>
 
         <div class="project-card glass" data-category="ml">
-          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/07-aiops-predictive-maintenance" target="_blank"><i class="fab fa-github"></i></a></div></div>
+          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/07-aiops-predictive-maintenance" target="_blank" rel="noopener noreferrer" aria-label="View project on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></div></div>
           <h3>AIOps Predictive Maintenance</h3>
           <p>Unsupervised Isolation Forest trained on continuous machine telemetry (vibration, temperature, pressure) to flag anomalies without labeled data.</p>
-          <div class="project-impact"> 95%+ anomaly detection rate</div>
+          <div class="project-impact"> Unsupervised telemetry anomaly detection</div>
           <div class="project-tags"><span>Scikit-learn</span><span>Isolation Forest</span><span>PostgreSQL</span></div>
         </div>
 
         <div class="project-card glass" data-category="ml">
-          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/09-sales-forecasting-analytics" target="_blank"><i class="fab fa-github"></i></a></div></div>
+          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/09-sales-forecasting-analytics" target="_blank" rel="noopener noreferrer" aria-label="View project on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></div></div>
           <h3>Sales Forecasting API</h3>
-          <p>ARIMA(5,1,2) time-series model trained on 180 days of transaction history, serving 30-day ahead predictions via a FastAPI REST endpoint.</p>
-          <div class="project-impact"> 30% inventory accuracy improvement</div>
+          <p>ARIMA time-series model built on historical sales data, serving 30-day ahead predictions via a FastAPI REST endpoint.</p>
+          <div class="project-impact"> 30% fewer inventory discrepancies</div>
           <div class="project-tags"><span>ARIMA</span><span>FastAPI</span><span>PostgreSQL</span><span>Statsmodels</span></div>
         </div>
 
         <div class="project-card glass" data-category="ml">
-          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/08-customer-satisfaction-mlops" target="_blank"><i class="fab fa-github"></i></a></div></div>
+          <div class="project-header"><span class="project-icon"></span><div class="project-links"><a href="https://github.com/Srimathinithya/data-engineering-projects/tree/master/08-customer-satisfaction-mlops" target="_blank" rel="noopener noreferrer" aria-label="View project on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></div></div>
           <h3>Customer Satisfaction MLOps</h3>
           <p>MLflow-tracked Random Forest classifier with full experiment logging, metric storage, and model registry management for production rollouts.</p>
           <div class="project-impact"> Full model lineage tracking</div>
@@ -234,17 +240,17 @@
     <div class="section-inner">
       <div class="section-label">// contact</div>
       <h2 class="section-title">Let's Connect</h2>
-      <p class="contact-desc">I'm actively looking for full-time Data Engineer or MLOps roles. Feel free to reach out!</p>
+      <p class="contact-desc">Let's connect about data engineering, Python development, API platforms, and opportunities to build reliable data systems.</p>
       <div class="contact-cards">
         <a href="mailto:csesrimathi@gmail.com" class="contact-card glass">
           <i class="fas fa-envelope"></i>
           <span>csesrimathi@gmail.com</span>
         </a>
-        <a href="https://www.linkedin.com/in/srimathi-sekaran-335179274" target="_blank" class="contact-card glass">
+        <a href="https://www.linkedin.com/in/srimathi-sekaran-335179274" target="_blank" rel="noopener noreferrer" class="contact-card glass">
           <i class="fab fa-linkedin"></i>
           <span>LinkedIn Profile</span>
         </a>
-        <a href="https://github.com/Srimathinithya" target="_blank" class="contact-card glass">
+        <a href="https://github.com/Srimathinithya" target="_blank" rel="noopener noreferrer" class="contact-card glass">
           <i class="fab fa-github"></i>
           <span>github.com/Srimathinithya</span>
         </a>

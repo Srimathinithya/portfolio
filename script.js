@@ -35,8 +35,9 @@ const projectCards = document.querySelectorAll('.project-card');
 filterBtns.forEach(btn => {
   btn.addEventListener('click', () => {
     // Update active button
-    filterBtns.forEach(b => b.classList.remove('active'));
+    filterBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
     btn.classList.add('active');
+    btn.setAttribute('aria-pressed', 'true');
 
     const filter = btn.dataset.filter;
 
@@ -44,7 +45,6 @@ filterBtns.forEach(btn => {
       const cat = card.dataset.category;
       if (filter === 'all' || cat === filter) {
         card.classList.remove('hidden');
-        card.style.animation = 'fadeIn 0.3s ease forwards';
       } else {
         card.classList.add('hidden');
       }
@@ -52,60 +52,22 @@ filterBtns.forEach(btn => {
   });
 });
 
-// ===== SCROLL REVEAL ANIMATION =====
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.style.opacity = '1';
-      entry.target.style.transform = 'translateY(0)';
-    }
-  });
-}, { threshold: 0.1 });
 
-// Apply initial hidden state and observe
-const revealEls = document.querySelectorAll(
-  '.project-card, .skill-group, .info-card, .contact-card'
-);
-revealEls.forEach((el, i) => {
-  el.style.opacity = '0';
-  el.style.transform = 'translateY(30px)';
-  el.style.transition = `opacity 0.5s ease ${i * 0.05}s, transform 0.5s ease ${i * 0.05}s`;
-  observer.observe(el);
-});
-
-// ===== SMOOTH ANCHOR SCROLL =====
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', (e) => {
-    e.preventDefault();
-    const target = document.querySelector(anchor.getAttribute('href'));
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  });
-});
-
-// ===== HERO STAT COUNTER ANIMATION =====
-function animateCounter(el, target, suffix = '') {
-  let count = 0;
-  const step = Math.ceil(target / 60);
-  const timer = setInterval(() => {
-    count = Math.min(count + step, target);
-    el.textContent = count + suffix;
-    if (count >= target) clearInterval(timer);
-  }, 20);
+// Keep content visible without JavaScript or animation support.
+const menuToggle = document.querySelector('.menu-toggle');
+const navList = document.getElementById('nav-links');
+function closeMenu() {
+  navList.classList.remove('is-open');
+  menuToggle.setAttribute('aria-expanded', 'false');
 }
-
-const statNums = document.querySelectorAll('.stat-num');
-const heroObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      const targets = [10, 500, 95];
-      const suffixes = ['', '+', '%'];
-      statNums.forEach((el, i) => animateCounter(el, targets[i], suffixes[i]));
-      heroObserver.disconnect();
-    }
-  });
-}, { threshold: 0.5 });
-
-const heroStats = document.querySelector('.hero-stats');
-if (heroStats) heroObserver.observe(heroStats);
+menuToggle.addEventListener('click', () => {
+  const isOpen = navList.classList.toggle('is-open');
+  menuToggle.setAttribute('aria-expanded', String(isOpen));
+});
+navLinks.forEach(link => link.addEventListener('click', closeMenu));
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && navList.classList.contains('is-open')) {
+    closeMenu();
+    menuToggle.focus();
+  }
+});

@@ -239,3 +239,39 @@ footer strong { color: var(--text); }
   .projects-grid { grid-template-columns: 1fr; }
   .hero-stats { gap: 1rem; }
 }
+
+/* Resume-aligned experience and accessible navigation */
+section { scroll-margin-top: 85px; }
+.hero-content, .hero-visual { position: relative; min-width: 0; }
+.info-card, .contact-card { min-width: 0; overflow-wrap: anywhere; }
+.experience-list { display: grid; gap: 1.25rem; }
+.experience-card { padding: 1.75rem; }
+.experience-heading { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.experience-heading span, .company { color: var(--accent2); }
+.company { margin: .4rem 0 1rem; }
+.experience-card ul { padding-left: 1.25rem; }
+.experience-card li { margin-bottom: .65rem; }
+.experience-card li, .experience-card > p:last-child { color: var(--text-muted); }
+.project-kind { color: var(--text-muted); font-size: .8rem; }
+.project-tags span { color: #c4a0ff; }
+.code-body { overflow-x: auto; }
+.menu-toggle { display: none; background: var(--surface); border: 1px solid var(--border); color: var(--text); border-radius: 6px; padding: .5rem .8rem; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent2); outline-offset: 5px; }
+.skip-link { position: fixed; top: -80px; left: 1rem; z-index: 200; background: var(--bg2); color: #fff; padding: .8rem; }
+.skip-link:focus { top: .5rem; }
+@media (max-width: 768px) {
+  .menu-toggle { display: block; margin-left: auto; margin-right: 1rem; }
+  .nav-links.is-open { display: flex; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; padding: 1rem 1.5rem; background: var(--bg2); }
+  .nav-links.is-open a { display: block; padding: .6rem 0; }
+  .hero-stats { align-items: flex-start; }
+  .stat { flex: 1; }
+  .stat-label { font-size: .72rem; }
+}
+@media (max-width: 420px) {
+  .about-cards { grid-template-columns: 1fr; }
+  .contact-card { padding: 1rem; font-size: .85rem; max-width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
