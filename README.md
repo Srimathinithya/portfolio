@@ -1,22 +1,63 @@
-# Srimathi Sekaran — Portfolio
+# Srimathi Sekaran — Data in Orbit
 
-Static portfolio updated from the supplied resume. Includes professional experience, technical skills, 11 featured projects, project filters, contact links, responsive navigation, and a downloadable resume.
+An animated portfolio for Srimathi Sekaran, Junior Data Engineer. Built with plain HTML, CSS, JavaScript, and Canvas; no framework, API key, npm installation, or build step required.
 
 ## Preview
 
-Open `index.html` in a browser, or run `python3 -m http.server 8000` in this folder and visit http://localhost:8000.
+```bash
+python3 -m http.server 8000
+```
 
-## Update GitHub
+Open http://localhost:8000. Opening `index.html` directly also works. Clipboard support depends on the browser and secure context; a manual-copy fallback is included.
 
-Copy the contents of this folder into the root of `Srimathinithya/portfolio`, replacing `index.html`, `styles.css`, and `script.js`, and adding `resume.pdf` and this README. Preserve any existing repository configuration files.
+## Design & interaction
 
-This site needs no build step. Keep your existing GitHub Pages configuration. The separate profile `README.md` delivered alongside this ZIP belongs in your GitHub profile repository, not here.
+- A rotating, pointer-responsive data globe with projected particles and orbital packets.
+- Dark forest tones, lime accents, oversized typography, and a lavender access-platform case study.
+- Scroll reveals, an animated skills ribbon, project artwork, gentle pointer tilt, and lifecycle highlights.
+- Eleven filterable projects and accessible native dialogs for project details.
+- Four interactive pipeline stages, experience timeline, expandable skills, and resume download.
+- Motion toggle with local preference persistence and automatic respect for system reduced-motion settings.
+- Canvas rendering pauses when off screen or the browser tab is hidden; pixel density is capped.
+- Semantic navigation, keyboard focus, Escape-to-close dialogs, mobile menu, clipboard fallback, and static content without JavaScript.
 
-## Content and assets
+Animations and the pipeline explorer are conceptual illustrations, not live operational data. Experience and metrics follow the supplied resume. Existing project source links are retained; the Credential Management Platform links to its case study because no public source repository was supplied.
 
-- `index.html`: biography, experience, skills, projects, and contact details.
-- `styles.css`: existing dark theme with responsive layout and accessibility improvements.
-- `script.js`: project filters and navigation.
-- `resume.pdf`: supplied resume, linked by the download button.
+## Upload to GitHub
 
-The Credential Management Platform is described without a repository link because no public source URL was supplied. Existing project links are retained. Fonts and icons load from Google Fonts and cdnjs; system fonts provide a fallback. Profile README badges and statistics are external services and may be temporarily unavailable.
+Download and extract `portfolio-animated.zip`. Assuming your existing repository is at `~/Downloads/portfolio`:
+
+```bash
+cd ~/Downloads
+unzip portfolio-animated.zip -d portfolio-animated
+cd ~/Downloads/portfolio
+git pull --ff-only origin main
+cp ~/Downloads/portfolio-animated/portfolio-main/{index.html,styles.css,script.js,favicon.svg,resume.pdf,README.md} .
+git status
+git add index.html styles.css script.js favicon.svg resume.pdf README.md
+git commit -m "Launch animated Data in Orbit portfolio"
+git push origin main
+```
+
+If you do not have a checkout, clone first:
+
+```bash
+cd ~/Downloads
+git clone https://github.com/Srimathinithya/portfolio.git
+```
+
+Keep the existing GitHub Pages configuration. The source files belong in the repository root. Your separate GitHub profile README is unrelated to this portfolio README.
+
+## Editing
+
+- `index.html`: personal information, metrics, experience, project content, and contact links.
+- `styles.css`: palette, typography, responsive layouts, and animations.
+- `script.js`: filters, dialogs, pipeline explanations, motion control, and canvas illustration.
+- `resume.pdf`: supplied resume; replace with your latest PDF using the same filename.
+- `favicon.svg`: site icon.
+
+Google Fonts are optional; local system fonts act as fallback. No external JavaScript libraries are loaded by the portfolio.
+
+## Validation
+
+Verified in Chromium at 320, 375, 768, 1024, and 1440 pixel widths with no horizontal page overflow. Checked canvas initialization, all project filters, dialog opening/closing and case-study links, pipeline stages, mobile navigation, motion persistence, system reduced motion, and the no-JavaScript fallback. Desktop, mobile, project, case-study, and dialog screenshots were inspected. Automated interaction checks completed without JavaScript page errors.
